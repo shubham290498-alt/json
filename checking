@@ -1,0 +1,17 @@
+[
+  {
+    "user_name": "Alice",
+    "sentiment_score": 92,
+    "is_flagged_for_review": false
+  },
+  {
+    "user_name": "Bob",
+    "sentiment_score": 25,
+    "is_flagged_for_review": true
+  },
+  {
+    "user_name": "Charlie",
+    "sentiment_score": 78,
+    "is_flagged_for_review": false
+  }
+]
